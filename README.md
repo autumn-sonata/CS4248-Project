@@ -1,4 +1,21 @@
-# CS4248-Project
+# CS4248-Project: Fake News Classification
+
+Classifies news articles as **satire, hoax, propaganda or trusted** and compares a Logistic Regression baseline with CNN, BiLSTM (GloVe) and DistilBERT models. Also tests how well the models generalise to outside datasets, with NER masking and synonym augmentation. NUS CS4248 (Natural Language Processing) group project.
+
+**Stack:** Python · TensorFlow / Keras · scikit-learn · spaCy · Hugging Face DistilBERT
+
+## Results
+
+4-way macro F1-score (%) on the Labeled Unreliable News (LUN) dataset, from the [project report](CS4248_Project_Final_Report_Group_2.pdf):
+
+| Model | LUN-dev | LUN-test |
+| --- | --- | --- |
+| Logistic Regression | 95.93 | 71.58 |
+| CNN | 96.63 | 54.29 |
+| **BiLSTM (GloVe)** | 95.11 | **73.76** |
+| DistilBERT | 99.45 | 54.10 |
+
+BiLSTM scored highest on the held-out LUN-test set, above the best published baseline the report compares against (GCN + attention, 67.08).
 
 ### Getting started
 1) Make sure a fresh Python 3.11.8 environment is installed
